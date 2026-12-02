@@ -23,6 +23,8 @@ const eslintConfig = defineConfig([
     "coverage/**",
     "playwright-report/**",
     "test-results/**",
+    // Google Apps Script テンプレート（Next.js アプリとは別物。node gas/hina-beauty-sns/test/run-tests.js で検証）
+    "gas/**",
   ]),
 ]);
 
