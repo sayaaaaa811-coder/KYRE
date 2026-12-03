@@ -13,6 +13,15 @@
   --color-alert: #9b3b3b;
   --color-alert-soft: #f8eeee;
 
+  /* KYRE Guest（/dj）夜用テーマ */
+  --color-night: #0b0b0d;
+  --color-surface: #15151a;
+  --color-surface-2: #1d1d24;
+  --color-edge: #2c2c35;
+  --color-cream: #f4f1ea;
+  --color-dim: #a7a29a;
+  --color-gold-light: #e2c992;
+
   --font-sans: var(--font-noto-sans-jp), "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
   --font-serif: var(--font-noto-serif-jp), "Hiragino Mincho ProN", "Yu Mincho", serif;
 }
@@ -60,4 +69,25 @@ body {
 
 .animate-fade-in {
   animation: kyre-fade-in 180ms ease-out both;
+}
+
+/* KYRE Guest: 夜の現場でも読みやすい暗い背景 */
+html:has(.theme-night) {
+  background: var(--color-night);
+  color-scheme: dark;
+}
+html:has(.theme-night) body {
+  background: var(--color-night);
+  color: var(--color-cream);
+}
+.theme-night input[type="date"],
+.theme-night input[type="time"],
+.theme-night input[type="datetime-local"] {
+  color-scheme: dark;
+}
+.scrollbar-none {
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
 }
